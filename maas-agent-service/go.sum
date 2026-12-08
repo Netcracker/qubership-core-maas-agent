@@ -176,8 +176,8 @@ github.com/netcracker/qubership-core-lib-go-actuator-common/v2 v2.13.0 h1:d2K0t2
 github.com/netcracker/qubership-core-lib-go-actuator-common/v2 v2.13.0/go.mod h1:nmwvo/94+z6OTY9FMlEodo9iLOGkDNxMd24/d+PZL0I=
 github.com/netcracker/qubership-core-lib-go-error-handling/v3 v3.8.0 h1:h2cdLJoA8j0l9V7SP2I6SnG1kCNT8uQRciMR0dDf4m0=
 github.com/netcracker/qubership-core-lib-go-error-handling/v3 v3.8.0/go.mod h1:ZmKo44dyn5MYBv0mZgTVr6CxjZUltFraXMNudweMuYI=
-github.com/netcracker/qubership-core-lib-go-fiber-server-utils/v3 v3.0.0-20261207103930-45be12c6235d h1:b9lnoIT6dt75SI+uRGjtO0m2UltDswSqNVzE8G5w+ZU=
-github.com/netcracker/qubership-core-lib-go-fiber-server-utils/v3 v3.0.0-20261207103930-45be12c6235d/go.mod h1:+EJHWXd4ybVn2E0XscoiChy8nI9VSr2PQWHMBfjCaOM=
+github.com/netcracker/qubership-core-lib-go-fiber-server-utils/v3 v3.0.0-20261208155444-8b91bb530c3c h1:47acx5/LJrT7uSIrUHcHwd03CLgdy/LgSq17w5gN8pI=
+github.com/netcracker/qubership-core-lib-go-fiber-server-utils/v3 v3.0.0-20261208155444-8b91bb530c3c/go.mod h1:bkb7O9pi4iX8mIcwpiwPVmf1yFdPOyEqT/QIp8JPSGk=
 github.com/netcracker/qubership-core-lib-go-rest-utils/v2 v2.12.1-0.20261207111447-d229f66fc698 h1:L5cdoTlNwg5j6XlElhnpTvu9YUMvxnF503m7D3vzLCo=
 github.com/netcracker/qubership-core-lib-go-rest-utils/v2 v2.12.1-0.20261207111447-d229f66fc698/go.mod h1:PJgvGJwQpXnfay3svnx7FdneO/WvwbAzaeFGnC1k0A0=
 github.com/netcracker/qubership-core-lib-go/v3 v3.16.0 h1:awDLA+pkvn0w6xFULibKlL/TNqEdzYC81NILZtjzcNc=
