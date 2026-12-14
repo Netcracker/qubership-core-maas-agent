@@ -263,8 +263,8 @@ public class ExpectedRoutesIT {
             }
             
             if (expectedStatus == 200) {
-                assertTrue(code != 404,
-                    String.format("Route %s on %s gateway should be accessible, got %d", 
+                assertTrue(code != 404 && code != 403,
+                    String.format("Route %s on %s gateway should be accessible, got %d",
                         path, gatewayType, code));
             } else {
                 assertEquals(expectedStatus, code,
@@ -290,8 +290,12 @@ public class ExpectedRoutesIT {
             }
             
             if (expectedStatus == 200) {
-                assertTrue(response.code() != 404,
-                    String.format("Route %s on %s gateway should be accessible, got %d", 
+                assertTrue(response.code() != 404 && response.code() != 403,
+                    String.format("Route %s on %s gateway should be accessible, got %d",
+                        path, gatewayType, response.code()));
+            } else if (expectedStatus == 404) {
+                assertTrue(response.code() == 404 || response.code() == 403,
+                    String.format("Route %s on %s gateway should be missing (404) or denied (403), got %d",
                         path, gatewayType, response.code()));
             } else {
                 assertEquals(expectedStatus, response.code(),
@@ -319,7 +323,7 @@ public class ExpectedRoutesIT {
                         .build();
                 
                 try (Response response = okHttpClient.newCall(request).execute()) {
-                    if (response.code() >= 500) {
+                    if (response.code() == 403 || response.code() == 404 || response.code() >= 500) {
                         failedRoutes.add(String.format("%s:%s (status %d)", gatewayType, route, response.code()));
                         log.error("Route failed: {} -> {}", fullUrl, response.code());
                     }
