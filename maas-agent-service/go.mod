@@ -1,16 +1,16 @@
 module github.com/netcracker/qubership-core-maas-agent/maas-agent-service/v2
 
-go 1.26.10
+go 1.27.0
 
 require (
 	github.com/fasthttp/websocket v1.5.12
 	github.com/gofiber/fiber/v2 v2.52.16
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/google/uuid v1.6.0
-	github.com/netcracker/qubership-core-lib-go-actuator-common/v2 v2.13.1
+	github.com/netcracker/qubership-core-lib-go-actuator-common/v2 v2.13.2
 	github.com/netcracker/qubership-core-lib-go-fiber-server-utils/v2 v2.12.0
-	github.com/netcracker/qubership-core-lib-go-rest-utils/v2 v2.13.0
-	github.com/netcracker/qubership-core-lib-go/v3 v3.16.1
+	github.com/netcracker/qubership-core-lib-go-rest-utils/v2 v2.13.1
+	github.com/netcracker/qubership-core-lib-go/v3 v3.16.2
 	github.com/stretchr/testify v1.12.1
 	github.com/valyala/fasthttp v1.83.0
 )
